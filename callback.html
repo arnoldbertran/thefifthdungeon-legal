@@ -1,0 +1,12 @@
+﻿<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Authorization complete</title></head>
+<body style="font-family:sans-serif;max-width:40em;margin:3em auto;padding:0 1em">
+<h1>Authorization complete</h1>
+<p id="ok" hidden>Copy this code into the app: <code id="code" style="word-break:break-all"></code></p>
+<p id="err" hidden>No code received.</p>
+<script>
+var p = new URLSearchParams(window.location.search), c = p.get("code");
+if (c) { document.getElementById("code").textContent = c; document.getElementById("ok").hidden = false; }
+else { document.getElementById("err").hidden = false; }
+</script></body></html>
